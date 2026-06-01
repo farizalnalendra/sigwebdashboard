@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WebGIS - Dashboard Kesehatan Kabupaten Sleman</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      }
+    </style>
+  </head>
+  <body class="bg-slate-950 text-slate-300 flex flex-col min-h-screen">
+    <header class="bg-slate-900 border-b border-slate-800 shadow-sm">
+      <div class="max-w-6xl mx-auto px-4 py-6 text-center">
+        <h1 class="text-xl md:text-2xl font-semibold tracking-tight text-white">DASHBOARD KESEHATAN</h1>
+        <p class="text-xs md:text-sm text-slate-500 font-medium tracking-widest uppercase mt-1">Kabupaten Sleman</p>
+      </div>
+    </header>
+
+    <main class="flex-grow max-w-6xl w-full mx-auto p-4 md:p-6">
+      <div class="bg-slate-900 rounded-lg shadow-2xl border border-slate-800 overflow-hidden">
+        <iframe class="w-full aspect-video min-h-[600px] md:min-h-[800px]" allowfullscreen style="border: none" src="http://localhost:7080/mapstore/dashboard-embedded.html#/36"></iframe>
+      </div>
+    </main>
+
+    <footer class="py-6 text-center text-xs text-slate-600 border-t border-slate-900">&copy; 2026 Dinas Kesehatan Kab. Sleman</footer>
+  </body>
+</html>
